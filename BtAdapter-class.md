@@ -7,7 +7,7 @@ The BtAdapter class deals with all Bluetooth adapter actions.
 ##### BtAdapter(id)
 `btAdapter = BtAdapter(0)  #create BtAdapter for hci0`
 
-#### Action
+#### Actions
 ##### Start Scanning
 `success = btAdapter.enableScanning()`
 
