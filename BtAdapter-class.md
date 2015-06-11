@@ -19,6 +19,9 @@ The BtAdapter class deals with all Bluetooth adapter actions.
     from blueberrypyhelper import BtAdapter
 
     class CustomScanner(BtAdapter):
+      def __init__(self):
+         BtAdapter.__init__(self, 0)  #use hci0
+    
       def onAdvertisementScanned(self, adv):
         #Handle advertisement
         self.printAdvertisement(adv)
